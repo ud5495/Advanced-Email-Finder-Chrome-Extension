@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>LeadFinder Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="dash-head"><div class="brand">✉ <span>LeadFinder</span></div><span class="muted">Local contact database</span></header>
+  <main class="wide">
+    <div class="title-row"><div><h1>Lead dashboard</h1><p class="muted">Manage contacts saved in this Chrome profile.</p></div>
+      <div class="actions"><button id="exportBtn" class="secondary">Export CSV</button><button id="copyBtn" class="secondary">Copy emails</button></div>
+    </div>
+    <section class="stats">
+      <article><span>Total leads</span><strong id="total">0</strong></article>
+      <article><span>Unique emails</span><strong id="unique">0</strong></article>
+      <article><span>Valid format</span><strong id="valid">0</strong></article>
+    </section>
+    <div class="toolbar"><input id="search" placeholder="Search name, email, company or title..."><button id="clearBtn" class="danger">Clear all leads</button></div>
+    <div class="table-wrap"><table><thead><tr><th>Name</th><th>Email</th><th>Company</th><th>Job title</th><th>Source</th><th>Added</th><th></th></tr></thead><tbody id="rows"></tbody></table></div>
+    <p id="empty" class="empty">No leads saved yet. Use the extension icon to add your first lead.</p>
+    <p id="notice" role="status"></p>
+    <p class="disclaimer">Email checks here validate syntax only. They do not confirm mailbox existence, deliverability, or permission to contact.</p>
+  </main>
+  <script src="dashboard.js"></script>
+</body>
+</html>
