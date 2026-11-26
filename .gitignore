@@ -1,0 +1,10 @@
+# Local AI project memory — machine-specific, never commit
+BRAIN.md
+.claude/skills/project-brain/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/

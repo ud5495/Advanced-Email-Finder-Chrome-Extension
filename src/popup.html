@@ -9,11 +9,23 @@
 <body class="popup">
   <header><div class="brand">✉ <span>LeadFinder</span></div><a href="dashboard.html" target="_blank">Dashboard ↗</a></header>
   <main>
+    <section class="search-box">
+      <h2>Start a LinkedIn search</h2>
+      <p class="hint">Opens people search in your logged-in session.</p>
+      <label>Keywords *<input id="keyword" placeholder="e.g. marketing director SaaS"></label>
+      <label>Location<input id="location" placeholder="Best effort — set filters on LinkedIn"></label>
+      <button type="button" id="startBtn">▶ Start search</button>
+      <button type="button" id="captureBtn" class="secondary">Capture current profile</button>
+      <div id="searchMessage" role="status"></div>
+    </section>
+
+    <hr class="divider">
+
     <h1>Save a lead</h1>
     <p class="muted">Add contact details you are authorized to collect.</p>
     <form id="leadForm">
       <label>Full name<input name="name" placeholder="Jane Smith"></label>
-      <label>Business email *<input name="email" type="email" required placeholder="jane@company.com"></label>
+      <label>Business email<input name="email" type="email" placeholder="jane@company.com"></label>
       <label>Company<input name="company" placeholder="Company name"></label>
       <label>Job title<input name="title" placeholder="Marketing Director"></label>
       <label>Profile / source URL<input name="url" type="url" placeholder="https://..."></label>

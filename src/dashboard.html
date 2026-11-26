@@ -17,11 +17,27 @@
       <article><span>Unique emails</span><strong id="unique">0</strong></article>
       <article><span>Valid format</span><strong id="valid">0</strong></article>
     </section>
-    <div class="toolbar"><input id="search" placeholder="Search name, email, company or title..."><button id="clearBtn" class="danger">Clear all leads</button></div>
+    <div class="toolbar"><input id="search" placeholder="Search name, email, company, title, notes..."><button id="clearBtn" class="danger">Clear all leads</button></div>
     <div class="table-wrap"><table><thead><tr><th>Name</th><th>Email</th><th>Company</th><th>Job title</th><th>Source</th><th>Added</th><th></th></tr></thead><tbody id="rows"></tbody></table></div>
     <p id="empty" class="empty">No leads saved yet. Use the extension icon to add your first lead.</p>
     <p id="notice" role="status"></p>
-    <p class="disclaimer">Email checks here validate syntax only. They do not confirm mailbox existence, deliverability, or permission to contact.</p>
+
+    <details class="settings">
+      <summary>Settings &amp; email lookup</summary>
+      <div class="grid">
+        <label class="toggle"><input type="checkbox" id="autoCapture" checked> Show the capture card automatically on LinkedIn profiles</label>
+        <label>Hunter.io API key
+          <input id="hunterKey" type="password" autocomplete="off" placeholder="Optional — enables Find email">
+        </label>
+      </div>
+      <div class="actions">
+        <button id="saveSettings" class="secondary">Save settings</button>
+        <button id="clearKey" class="danger">Remove API key</button>
+      </div>
+      <p class="hint">Stored only in this Chrome profile. The key is sent only to api.hunter.io when you click “Find email”. Domain lookups consume your Hunter plan quota.</p>
+    </details>
+
+    <p class="disclaimer">Email checks here validate syntax only. A Hunter lookup asks a third-party service and may still miss or misidentify an address. Neither confirms permission to contact anyone.</p>
   </main>
   <script src="dashboard.js"></script>
 </body>
